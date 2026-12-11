@@ -1,6 +1,6 @@
 # 发布日期时间时钟
 
-当前状态：本地交付物已生成，GitHub 和飞书均尚未上传。具体开发者中心入口待用户提供。
+GitHub 仓库：[Bigboyman/feishu-plugins](https://github.com/Bigboyman/feishu-plugins)（私有，主分支 `main`）。飞书尚未上传，具体开发者中心入口待用户提供。
 
 ## 1. 生成构建交付物
 
@@ -17,9 +17,9 @@ npm run pack:clock
 
 ## 2. 上传 GitHub
 
-建议统一仓库名 `feishu-plugins`，中文描述“飞书插件项目：多维表格仪表盘、侧边栏、字段捷径与自动化”。首个插件目录为 `plugins/bitable/dashboard/clock`。
+统一仓库为 `Bigboyman/feishu-plugins`，按产品与插件点位分类维护。首个插件目录为 `plugins/bitable/dashboard/clock`。
 
-拿到目标账号或现有仓库及可用 GitHub 授权后，再创建/关联远程仓库、提交并推送。可见性以用户要求为准；未指定时先使用私有仓库，若飞书发布入口需要公开拉取源码，再核对调整。
+本机使用经官方 SHA-256 校验的 GitHub CLI，通过用户本人完成设备授权后上传。后续可使用 `gh auth status` 检查登录，然后正常提交和推送。当前仓库使用私有可见性；若飞书发布入口需要公开拉取源码，再核对调整。
 
 提交根项目、插件源码、锁文件、说明和两份 dist 快照；不提交 node_modules、本机配置、密钥或登录凭据。发布版本可附 ZIP 和校验文件。
 
@@ -39,7 +39,7 @@ npm run pack:clock
 - 简短描述：在仪表盘显示每秒更新的北京时间，支持中文完整日期、全角冒号和自适应字号。
 - 建议类别：效率；最终以当前页面分类列表为准。
 - 图标：`plugins/bitable/dashboard/clock/public/clock.svg`。
-- 项目代码地址：待 GitHub 推送后填写真实地址。
+- 项目代码地址：`https://github.com/Bigboyman/feishu-plugins`。若入口要求插件工程子目录，使用 `plugins/bitable/dashboard/clock`；需以当前表单支持情况为准。
 - 使用录屏：需在真实飞书验收后录制，不超过 20 秒；当前只有独立预览截图。
 - 当前日期格式固定为中文，界面文案提供中/英/日；市场是否接受这种固定格式需以实际审核意见为准。
 

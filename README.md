@@ -2,6 +2,8 @@
 
 集中维护飞书插件的项目，按产品、插件点位、具体功能三级分类。后续飞书插件统一收录到这里。
 
+GitHub 仓库：[Bigboyman/feishu-plugins](https://github.com/Bigboyman/feishu-plugins)（私有）。
+
 ## 插件目录
 
 | 产品 | 点位 | 插件 | 路径 | 状态 |
@@ -57,7 +59,7 @@ npm run preview
 ## 当前发布状态
 
 - 本地项目已建立并初始化 Git。
-- GitHub 尚未上传：本机未发现可用的 GitHub 凭据，目标账号/仓库待用户提供。
+- GitHub 仓库：`Bigboyman/feishu-plugins`，主分支 `main`。时钟文件包在[版本发布页](https://github.com/Bigboyman/feishu-plugins/releases/tag/dashboard-clock-v0.1.0)提供。
 - 飞书尚未上传或发布：用户所指开发者中心的具体网址待核对，也尚未进行真实宿主联调。
 
 ## 来源与许可
