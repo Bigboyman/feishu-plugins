@@ -1,0 +1,19 @@
+{
+  "name": "feishu-plugins",
+  "version": "0.1.0",
+  "private": true,
+  "description": "飞书插件项目：按产品、插件点位分类维护",
+  "type": "module",
+  "workspaces": ["plugins/bitable/dashboard/*"],
+  "output": "dist",
+  "scripts": {
+    "dev": "npm run dev --workspace @feishu-plugins/dashboard-clock",
+    "test": "node --experimental-strip-types --test plugins/bitable/dashboard/clock/src/clock.test.ts",
+    "check": "npm run check --workspaces",
+    "build": "npm run build --workspace @feishu-plugins/dashboard-clock && node scripts/stage.mjs",
+    "pack:clock": "npm run build && node scripts/pack.mjs",
+    "preview": "npm run preview --workspace @feishu-plugins/dashboard-clock"
+  },
+  "devDependencies": { "fflate": "0.8.4" },
+  "engines": { "node": ">=22.18.0" }
+}

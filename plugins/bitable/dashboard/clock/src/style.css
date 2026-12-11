@@ -1,0 +1,48 @@
+:root { font-family: Inter, "SF Pro Display", "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif; color-scheme: light; --bg: #fff; --text: #1f2329; --muted: #646a73; --line: #dee0e3; --soft: #f5f6f7; --blue: #1456f0; --on-blue: #fff; color: var(--text); background: var(--bg); }
+:root[data-theme="dark"] { color-scheme: dark; --bg: #1f2329; --text: #f0f1f1; --muted: #b7bbc2; --line: #43464c; --soft: #2b2f36; --blue: #3165dc; --on-blue: #fff; }
+* { box-sizing: border-box; }
+body { margin: 0; width: 100%; height: 100dvh; min-width: 160px; }
+button, input, select { font: inherit; }
+button, input, select { outline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--blue); }
+[hidden] { display: none !important; }
+#app { height: 100%; display: flex; flex-direction: column; }
+.layout { min-height: 0; flex: 1; display: flex; background: var(--bg); }
+.display { min-width: 0; min-height: 0; flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: hidden; }
+.clock-content { width: 100%; text-align: center; }
+.clock-title { margin: 0 0 16px; font-size: 14px; line-height: 1.5; font-weight: 500; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.clock-value { display: block; white-space: nowrap; font-family: "SFMono-Regular", Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1.4; letter-spacing: -0.035em; }
+.clock-zone { color: var(--muted); margin: 14px 0 0; font-size: 12px; line-height: 1.4; }
+.settings { flex: 0 0 340px; width: 340px; position: relative; border-left: 1px solid var(--line); overflow-y: auto; background: var(--bg); padding: 26px 24px 90px; }
+.settings-heading { margin-bottom: 28px; }
+h1 { margin: 0 0 8px; font-size: 18px; font-weight: 600; line-height: 1.5; }
+.settings-heading p, .preview-note { font-size: 12px; line-height: 1.7; color: var(--muted); margin: 0; }
+.field { display: flex; flex-direction: column; gap: 9px; font-size: 14px; margin-bottom: 22px; }
+.field input, .field select { min-width: 0; width: 100%; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); padding: 10px 12px; font-size: 14px; min-height: 42px; }
+.field input:hover, .field select:hover { border-color: var(--muted); }
+.check-field { display: flex; align-items: center; gap: 9px; margin: -6px 0 26px; font-size: 14px; cursor: pointer; min-height: 28px; }
+.check-field input { width: 17px; height: 17px; margin: 0; accent-color: var(--blue); }
+.format-note { border-top: 1px solid var(--line); padding-top: 22px; margin: 6px 0 20px; font-size: 12px; color: var(--muted); }
+.format-note > span { color: var(--text); font-size: 14px; }
+.format-note p { line-height: 1.8; margin: 8px 0 0; }
+.format-note p:first-of-type { color: var(--text); white-space: nowrap; }
+.settings-footer { position: fixed; bottom: 0; right: 0; height: 76px; width: 340px; border-top: 1px solid var(--line); background: var(--bg); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 24px; }
+#save-status { margin: 0; font-size: 12px; color: var(--muted); line-height: 1.4; }
+/* From Uiverse.io by AhSiber — Tags: simple, minimalist, button.
+   Adapted from _references/galaxy/Buttons/AhSiber_great-gecko-98.html (MIT). */
+.clock-button { flex-shrink: 0; border: 1px solid var(--blue); border-radius: 6px; background: var(--blue); color: var(--on-blue); padding: 10px 14px; font-size: 14px; font-style: normal; cursor: pointer; min-height: 40px; }
+.clock-button:hover { filter: brightness(.93); }
+.clock-button:disabled { opacity: .5; cursor: wait; }
+.preview-bar { display: flex; align-items: center; gap: 10px; border-bottom: 1px solid var(--line); padding: 16px 24px; font-size: 14px; flex-shrink: 0; }
+.preview-badge { margin-left: auto; color: var(--muted); background: var(--soft); border-radius: 4px; font-size: 12px; padding: 5px 8px; }
+.notice { position: fixed; z-index: 10; left: 12px; top: 12px; max-width: calc(100% - 24px); border: 1px solid var(--line); box-shadow: 0 3px 12px #0001; background: var(--bg); border-radius: 8px; padding: 10px 12px; font-size: 12px; display: flex; align-items: center; gap: 16px; }
+.notice .clock-button { padding: 4px 10px; min-height: 30px; font-size: 12px; }
+@media (max-width: 620px) {
+  .is-config { flex-direction: column; overflow-y: auto; }
+  .is-config .display { flex: 0 0 220px; }
+  .settings { width: 100%; flex: 1 0 auto; border-left: 0; border-top: 1px solid var(--line); padding-top: 22px; overflow: visible; }
+  .settings-footer { width: 100%; }
+  .preview-bar { padding: 12px 16px; }
+}
+@media (max-height: 160px) { .clock-title { margin-bottom: 6px; } .clock-zone { display: none; } .display { padding: 10px 20px; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }
