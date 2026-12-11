@@ -2,7 +2,7 @@
 
 集中维护飞书插件的项目，按产品、插件点位、具体功能三级分类。后续飞书插件统一收录到这里。
 
-GitHub 仓库：[Bigboyman/feishu-plugins](https://github.com/Bigboyman/feishu-plugins)（私有）。
+GitHub 仓库：[Bigboyman/feishu-plugins](https://github.com/Bigboyman/feishu-plugins)（公开，无需登录即可查看源码和下载版本附件）。
 
 ## 插件目录
 
@@ -54,13 +54,13 @@ npm run preview
 - `releases/dashboard-clock-v0.1.0.zip`：打包后的静态文件及相邻 SHA-256 校验文件，运行 `npm run pack:clock` 生成。
 - ZIP 根目录直接包含 `index.html`、图标和 `assets/`；不包含源码、依赖或登录信息。
 
-**ZIP 是静态构建交付物，不代表已验证任何开发者中心都接受该包。** 仪表盘插件的上传入口需按实际页面核对；GitHub 源码地址和托管运行地址也各有用途。详见 [发布说明](docs/PUBLISHING.md) 和 [验证记录](docs/VALIDATION.md)。
+新版开发者中心支持仪表盘插件通过公开 GitHub 仓库部署。本仓库已设为公开，根目录 `output: "dist"` 指向当前时钟的编译快照；发布入口为[多维表格开发者中心](https://feishu.feishu.cn/base/developer/)。ZIP 保留作为静态交付物，不将其当作已验证的开发者中心专用上传包。详见 [发布说明](docs/PUBLISHING.md)、[官方文档核对](docs/DEVELOPER_CENTER_REVIEW.md) 和 [验证记录](docs/VALIDATION.md)。
 
 ## 当前发布状态
 
 - 本地项目已建立并初始化 Git。
 - GitHub 仓库：`Bigboyman/feishu-plugins`，主分支 `main`。时钟文件包在[版本发布页](https://github.com/Bigboyman/feishu-plugins/releases/tag/dashboard-clock-v0.1.0)提供。
-- 飞书尚未上传或发布：用户所指开发者中心的具体网址待核对，也尚未进行真实宿主联调。
+- 飞书发布入口已按用户提供的官方指南确认；尚未在开发者中心创建商品、发布插件或完成真实宿主联调。
 
 ## 来源与许可
 
